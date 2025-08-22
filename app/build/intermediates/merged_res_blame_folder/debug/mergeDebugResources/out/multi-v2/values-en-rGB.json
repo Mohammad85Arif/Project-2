@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.educationspark.app-mergeDebugResources-50:/values-en-rGB/values-en-rGB.xml",
+            "outputFile": "com.educationspark.app-mergeDebugResources-52:/values-en-rGB/values-en-rGB.xml",
             "map": [
                 {
                     "source": "C:\\Users\\moham\\.gradle\\caches\\8.12\\transforms\\b1276b08f0284fc791b085878d41e8de\\transformed\\ui-release\\res\\values-en-rGB\\values-en-rGB.xml",

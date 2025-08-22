@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.educationspark.app-mergeDebugResources-50:/values-zh-rHK/values-zh-rHK.xml",
+            "outputFile": "com.educationspark.app-mergeDebugResources-52:/values-zh-rHK/values-zh-rHK.xml",
             "map": [
                 {
                     "source": "C:\\Users\\moham\\.gradle\\caches\\8.12\\transforms\\dcff870e025a910f45472f1873c45047\\transformed\\core-1.13.1\\res\\values-zh-rHK\\values-zh-rHK.xml",

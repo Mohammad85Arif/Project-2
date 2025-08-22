@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.educationspark.app-mergeDebugResources-50:/values-de/values-de.xml",
+            "outputFile": "com.educationspark.app-mergeDebugResources-52:/values-de/values-de.xml",
             "map": [
                 {
                     "source": "C:\\Users\\moham\\.gradle\\caches\\8.12\\transforms\\530e9b72c34950175d1e5ffb5ab6c01c\\transformed\\material3-release\\res\\values-de\\values-de.xml",

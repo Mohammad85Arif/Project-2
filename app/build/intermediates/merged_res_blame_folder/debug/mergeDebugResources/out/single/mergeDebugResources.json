@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.educationspark.app-debug-54:/drawable_educationspark_logo.png.flat",
+        "source": "com.educationspark.app-main-56:/drawable/educationspark_logo.png"
+    },
+    {
+        "merged": "com.educationspark.app-debug-54:/drawable_banner.jpg.flat",
+        "source": "com.educationspark.app-main-56:/drawable/banner.jpg"
+    }
+]

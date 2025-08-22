@@ -20,7 +20,7 @@
 15-->[androidx.core:core:1.13.1] C:\Users\moham\.gradle\caches\8.12\transforms\dcff870e025a910f45472f1873c45047\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
 16
 17    <application
-17-->C:\Users\moham\AndroidStudioProjects\EducationSpark2\app\src\main\AndroidManifest.xml:4:5-18:19
+17-->C:\Users\moham\AndroidStudioProjects\EducationSpark2\app\src\main\AndroidManifest.xml:4:9-18:19
 18        android:allowBackup="true"
 18-->C:\Users\moham\AndroidStudioProjects\EducationSpark2\app\src\main\AndroidManifest.xml:5:9-35
 19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"

@@ -8,9 +8,17 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Login
 import androidx.compose.material.icons.filled.PersonAdd
 import androidx.compose.material3.*
+import androidx.compose.foundation.Image
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import com.educationspark.R
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.res.painterResource
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.height
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -32,7 +40,17 @@ fun EducationSparkApp() {
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("EducationSpark") },
+                title = {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Image(
+                            painter = painterResource(R.drawable.educationspark_logo),
+                            contentDescription = "EducationSpark logo",
+                            modifier = Modifier.height(24.dp)
+                        )
+                        Spacer(Modifier.width(8.dp))
+                        Text("EducationSpark")
+                    }
+                },
                 actions = {
                     TextButton(onClick = { nav.navigate(Screen.Home.route) }) { Text("Home") }
                     TextButton(onClick = { nav.navigate(Screen.Courses.route) }) { Text("Courses") }
@@ -51,7 +69,7 @@ fun EducationSparkApp() {
 @Composable
 private fun NavArea(nav: NavHostController, modifier: Modifier = Modifier) {
     NavHost(navController = nav, startDestination = Screen.Home.route, modifier = modifier) {
-        composable(Screen.Home.route) { HomeScreen(onEnroll = { nav.navigate(Screen.Courses.route) }) }
+        composable(Screen.Home.route) { HomeScreen(onEnroll = { nav.navigate(Screen.Courses.route) }, onExploreAbout = { nav.navigate(Screen.About.route) }) }
         composable(Screen.Courses.route) { CoursesScreen(onEnroll = { /* TODO */ }) }
         composable(Screen.Contact.route) { ContactScreen() }
         composable(Screen.About.route) { AboutScreen() }
